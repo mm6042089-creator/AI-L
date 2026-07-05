@@ -2,8 +2,6 @@ import streamlit as st
 import pandas as pd
 import sklearn
 import joblib
-print(joblib.__version__)
-print(sklearn.__version__)
 
 # Load model and scaler
 model = joblib.load("AdaBoostClassifier.pkl")
